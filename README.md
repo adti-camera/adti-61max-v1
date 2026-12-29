@@ -38,3 +38,6 @@ rated voltage range, and avoid noisy, unregulated wall AC-DC adapters.
 - Trigger interface and QGroundControl camera-control support are not stated on the page; Camera Assistant 1.0.1 notes do not list 61MAX V1.
 
 [Documentation history](CHANGELOG.md)
+
+- [Firmware](firmware/README.md) — Current firmware version, flashing
+  instructions, protocol notes, and download.
