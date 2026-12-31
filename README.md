@@ -12,6 +12,14 @@ Direct geotagging with a Pixhawk flight controller requires the separate ADTi PO
 - **Video** — Ethernet port for live video stream; HDMI HD video output.
 - **Integration** — Full aluminum structure, 72 × 68 × 106 mm, 12–28 V DC input.
 
+## Trigger and parameter settings
+
+- PWM triggering directly from the flight controller
+- GPIO triggering directly from the flight controller
+- MAVLink control and triggering via serial connection to the flight controller
+
+Set parameters with ADTi Camera Assistant, or directly in QGroundControl.
+
 ## Documentation
 
 | Task | Resource |
