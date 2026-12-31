@@ -2,13 +2,13 @@
 
 The ADTi 61MAX V1 is an ADTi self-developed 61 MP full-frame camera module using a Sony IMX455 back-illuminated sensor with drive-control circuitry and image-processing algorithms, a customized mechanical global inter-mirror shutter, and fixed-focus surveying lenses. The SDK control protocol can be opened to users.
 
-Direct geotagging with a Pixhawk flight controller requires the separate ADTi POS&CTRL unit (not built into the 61MAX V1); the camera itself provides a multi-interface hot-shoe output for PPK. Do not assume real-time EXIF position without the POS&CTRL unit.
+The camera provides a multi-interface hot-shoe output for PPK, and connects directly to the flight controller by serial port for MAVLink control and triggering. Parameters can be set directly in QGroundControl.
 
 ## Highlights
 
 - **Imaging** — Sony IMX455 full-frame back-illuminated CMOS, 61 MP, 9576 × 6388 JPEG stills, MP4 video; Socionext Milbeaut image processor.
 - **Lenses** — Non-interchangeable manual fixed-focus options at 21 mm, 35 mm and 50 mm, fixed f/5.6, focusing range 50 m to infinity.
-- **Geotagging** — Built-in multi-interface hot-shoe output for PPK. Direct geotagging with Pixhawk requires the ADTi POS&CTRL unit, purchased separately; it is not built in.
+- **Geotagging** — Built-in multi-interface hot-shoe output for PPK. MAVLink control and triggering via direct serial connection to the flight controller.
 - **Video** — Ethernet port for live video stream; HDMI HD video output.
 - **Integration** — Full aluminum structure, 72 × 68 × 106 mm, 12–28 V DC input.
 
